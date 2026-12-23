@@ -4,6 +4,7 @@
 <p align="center">你和 Codex 写代码，日常用掉的 Token 会变成小狐狸的晚饭钱。<br>等测试跑完，抬头看看，没准它正冲你挥爪。</p>
 
 <p align="center">
+  <a href="https://x.com/NieXuan52313"><strong>X:月狐 MoonFox</strong></a>
   <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-x64-1.8.9-1819.zip"><strong>下载 Windows x64</strong></a>　·　
   <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-arm64-1.8.9-1819.zip"><strong>Windows ARM64</strong></a>　·　
   <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Mac-arm64-1.8.9-1819.zip"><strong>Mac Apple 芯片版</strong></a>
