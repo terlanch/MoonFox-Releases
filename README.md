@@ -1,12 +1,12 @@
-<h1 align="center">月下狐灵 · MoonFox</h1>
+<h1 align="center">月狐 · MoonFox</h1>
 
 <p align="center"><strong>你的 Agent 伴生宠物，一只住在桌面上的 3D 白狐。</strong></p>
 <p align="center">你和 Codex 写代码，日常用掉的 Token 会变成小狐狸的晚饭钱。<br>等测试跑完，抬头看看，没准它正冲你挥爪。</p>
 
 <p align="center">
-  <a href="https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Windows-x64.zip"><strong>下载 Windows x64</strong></a>　·　
-  <a href="https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Windows-arm64.zip"><strong>Windows ARM64</strong></a>　·　
-  <a href="https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Mac-arm64.zip"><strong>Mac Apple 芯片版</strong></a>
+  <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-x64-1.8.9-1819.zip"><strong>下载 Windows x64</strong></a>　·　
+  <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-arm64-1.8.9-1819.zip"><strong>Windows ARM64</strong></a>　·　
+  <a href="https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Mac-arm64-1.8.9-1819.zip"><strong>Mac Apple 芯片版</strong></a>
 </p>
 
 <p align="center">
@@ -14,9 +14,13 @@
   <br><sub>「嗨，今天也一起写代码呀。」　·　月光狐在「樱雨春山」的拍照预览</sub>
 </p>
 
+**1.8.9 公开测试版** · 可直接以游客身份使用，支持中国大陆手机号登录。Google 登录仍限指定账号验证。Windows 实机验收待完成。
+
+[最新版本](https://github.com/terlanch/MoonFox-Releases/releases/latest) · [隐私政策](https://api.mymoonfox.com/moonfox/privacy/) · [帮助与支持](https://api.mymoonfox.com/moonfox/support/)
+
 ## 今天的 Token，够换一颗桂花团子了吗？
 
-第一次连接时，月下狐灵会记下你本机的 Codex 用量。从那一刻起，**每新增 10 万 Token，自动攒下 1 枚金币**。零头留到下次，合计 200 万 Token 就够买一颗 20 金币的桂花团子。
+第一次连接时，月狐会记下你本机的 Codex 用量。从那一刻起，**每新增 10 万 Token，自动攒下 1 枚金币**。零头留到下次，合计 200 万 Token 就够买一颗 20 金币的桂花团子。
 
 你可以亲手喂它，也可以在设置里开启「自己买食物、吃饭」。忙起来顾不上时，它会自己用金币补货，饿了就吃。想给下次旅行添点好运，还能给它捎上一张幸运签。
 
@@ -28,7 +32,7 @@
 
 ## 你跑任务，它去月牙岭
 
-出发只花 **40 点体力**，不用金币。打开自动出游，它就会自己去收集纪念品。每次回来，它会休息半小时，体力够了再出门。
+每次出发消耗 **5 金币和 40 点体力**。打开自动出游，它就会自己去收集纪念品。每次回来，它会休息半小时，体力够了再出门。
 
 带回金品或红品藏品时，留意一下桌面。背着小包袱的它会沿着水墨山路跑来，纵身跃出画卷，变回你身边的 3D 白狐。
 
@@ -51,11 +55,11 @@
 
 ## 带它回家
 
-| 你的电脑 | 下载最新稳定版 |
+| 你的电脑 | 下载 1.8.9 公开测试版 |
 | --- | --- |
-| Windows 10 / 11 · Intel 或 AMD 处理器 | [Windows x64](https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Windows-x64.zip) |
-| Windows 10 / 11 · ARM 处理器 | [Windows ARM64](https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Windows-arm64.zip) |
-| macOS 13 或更新版本 · Apple 芯片 | [Mac ARM64](https://github.com/terlanch/MoonFox-Releases/releases/latest/download/MoonFox-Mac-arm64.zip) |
+| Windows 10 / 11 · Intel 或 AMD 处理器 | [Windows x64](https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-x64-1.8.9-1819.zip) |
+| Windows 10 / 11 · ARM 处理器 | [Windows ARM64](https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Windows-arm64-1.8.9-1819.zip) |
+| macOS 13 或更新版本 · Apple 芯片 | [Mac ARM64](https://github.com/terlanch/MoonFox-Releases/releases/download/v1.8.9/MoonFox-Mac-arm64-1.8.9-1819.zip) |
 
 **Windows** 请完整解压后打开 `MoonFox.exe`，保留同目录的模型和字体。**Mac** 请解压后打开 `MoonFox.app`，当前版本使用本地临时签名，尚未通过 Apple 公证，系统可能会提示无法验证开发者。
 
@@ -64,7 +68,7 @@
 <details>
 <summary>它会读我的对话吗？</summary>
 
-不会。当前版本只接入本机 Codex 的会话编号和累计 Token 用量，用来计算新增金币。它不读取对话内容、项目代码或 API 密钥。养成进度和抓拍照片保存在本机。
+不会。月狐在本机统计 Codex 和可选的 WorkBuddy 新增用量，不向月狐账号服务上传对话正文。养成进度和抓拍照片保存在本机。
 
 </details>
 
