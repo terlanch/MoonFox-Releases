@@ -15,7 +15,7 @@
   <br><sub>「嗨，今天也一起写代码呀。」　·　月光狐在「樱雨春山」的拍照预览</sub>
 </p>
 
-**1.8.9 公开测试版** · 可直接以游客身份使用，支持中国大陆手机号登录。Google 登录仍限指定账号验证。Windows 实机验收待完成。
+**1.8.9 公开测试版** · 可直接以游客身份使用，支持中国大陆手机号登录。Google 登录已开放。已有玩家请先登录原账号，在「我的账号」中绑定 Google。Windows 实机验收待完成。
 
 [最新版本](https://github.com/terlanch/MoonFox-Releases/releases/latest) · [隐私政策](https://api.mymoonfox.com/moonfox/privacy/) · [帮助与支持](https://api.mymoonfox.com/moonfox/support/)
 
